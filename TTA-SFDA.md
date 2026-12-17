@@ -671,6 +671,8 @@ A curated list of awesome source-free domain adaptation resources. Your contribu
 
 - `ElimPCL` [Cheng et al., Proc. ICME 2025] **ElimPCL: Eliminating noise accumulation with progressive curriculum labeling for source-free domain adaptation** [[PDF]](https://arxiv.org/abs/2503.23712) [[G-Scholar]](https://scholar.google.com/scholar?cluster=15452441344301908136&hl=en)
 
+- `SPM` [Pulakurthi et al., Proc. ICIP 2025] **Shuffle PatchMix augmentation with confidence-margin weighted pseudo-labels for enhanced source-free domain adaptation** [[PDF]](https://arxiv.org/abs/2505.24216) [[G-Scholar--]]() [[CODE]](https://github.com/PrasannaPulakurthi/SPM)
+
 - `NVC-LLN` [Xu et al., IEEE TPAMI 2025] **Unraveling the mysteries of label noise in source-free domain adaptation: Theory and practice** [[PDF]](https://ieeexplore.ieee.org/abstract/document/10858421) [[G-Scholar]](https://scholar.google.com/scholar?cluster=6005165208774683209&hl=en) [[CODE]](https://github.com/xugezheng/labelNoiseInSFDA)
 
 - `LPR` [Yoo et al., IEEE TIP 2025] **Label space-induced pseudo label refinement for multi-source black-box domain adaptation** [[PDF]](https://openreview.net/forum?id=JGTC6WgO4T) [[G-Scholar]](https://scholar.google.com/scholar?cluster=16015071052944509661&hl=en)
