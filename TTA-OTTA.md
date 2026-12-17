@@ -687,6 +687,11 @@ vision-language models through dynamic embedding updates** [[PDF]](https://arxiv
 
 - `BufferTTA` [Kim et al., Proc. NeurIPS 2025] **Buffer layers for test-time adaptation** [[PDF]](https://arxiv.org/abs/2510.21271) [[G-Scholar]](https://scholar.google.com/scholar?cluster=14132625036190867276&hl=en) [[CODE--]](https://github.com/hyeongyu-kim/Buffer_TTA)
 
+
+#### 2026
+- `SCALAR` [Amar and Lindenbaum, Proc. NeurIPS 2026] **Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation** [[PDF]](https://arxiv.org/abs/2611.12242) [[G-Scholar]](https://scholar.google.com/scholar?cluster=3028771678414890809&hl=en) [[CODE]](https://github.com/r-isr/SCALAR)
+
+
 ### Attacks & Defenses
 - `TePA` [Cong et al., Proc. S&P 2024] **Test-time poisoning attacks against test-time adaptation models** [[PDF]](https://arxiv.org/abs/2308.08505) [[G-Scholar]](https://scholar.google.com/scholar?cluster=13810860861574844121&hl=en) [[CODE]](https://github.com/tianshuocong/TePA)
 
